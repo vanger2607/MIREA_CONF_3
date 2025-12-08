@@ -16,6 +16,8 @@ CLI-приложение `assembler.py` предназначено для тра
 Программа задается в формате YAML с корневым ключом `program`, который содержит список инструкций.  
 Каждая инструкция — объект с ключом `instr` и необязательными полями `A`, `B`, `C`.
 
+
+
 ### Пример структуры:
 
 ```yaml
@@ -47,11 +49,12 @@ program:
 ```bash
 git clone https://github.com/vanger2607/MIREA_CONFIGURATION.git
 cd MIREA_CONF_3
+git checkout stage_2
 ```
 2. Создаём виртуальное окружение и активируем его:
 ```bash
 python -m venv venv
-.\venv\Scripts\activate
+.\venv\Scripts\activate.bat
 ```
 3. Устанавливаем зависимости (strictyaml для парсинга YAML):
 ```bash
